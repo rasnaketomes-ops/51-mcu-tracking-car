@@ -1,0 +1,25 @@
+# Keil C51 编译中间文件
+*.OBJ
+*.LST
+*.M51
+*.lnp
+*.build_log.htm
+
+# Keil 用户界面状态
+*.uvgui.*
+*.uvguix.*
+
+# 编译输出 (可选择性保留 .hex 烧录文件)
+# *.hex
+
+# 备份文件
+*.bak
+*~
+
+# IDE 临时文件
+*.iex
+*.opt.bak
+
+# Windows 系统文件
+Thumbs.db
+Desktop.ini
